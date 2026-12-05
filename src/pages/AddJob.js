@@ -47,7 +47,7 @@ if (editjob) {
     } else {
 
         const token = localStorage.getItem("token");
-const res = await fetch("http://localhost:5000/api/jobs/add",
+const res = await fetch(process.env.REACT_APP_API_URL + "/jobs/add",
     {
         method: "POST",
         headers: {
