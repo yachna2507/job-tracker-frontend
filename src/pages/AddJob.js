@@ -28,7 +28,7 @@ function AddJob() {
         e.preventDefault();
         
 if (editjob) {
-        await fetch(process.env.REACT_APP_API_URL + /jobs/update/ + editjob._id},{
+        await fetch(process.env.REACT_APP_API_URL + "/jobs/update/" + editjob._id},{
             method:"PUT",
             headers: {
                 "Content-Type" : "application/json",
