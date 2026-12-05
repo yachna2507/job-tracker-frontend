@@ -10,7 +10,7 @@ const navigate = useNavigate();
 const handleLogin = async () => {
     try {
     const res = await 
-    fetch   `${process.env.REACT_APP_API_URL}/auth/login`,
+    fetch   process.env.REACT_APP_API_URL + "/auth/login",
         {
             method: "POST",
             headers: {
