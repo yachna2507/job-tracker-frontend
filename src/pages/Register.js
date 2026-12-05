@@ -11,7 +11,7 @@ const [password, setPassword] = useState("");
 const handleRegister = async () => {
     try {
         const res = await fetch(
-               `${process.env.REACT_APP_API_URL}/auth/register`,,
+               `${process.env.REACT_APP_API_URL}/auth/register`,
                   {
             method: "POST",
             headers: {
